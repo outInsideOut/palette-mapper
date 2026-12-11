@@ -1,5 +1,7 @@
 # Palette Mapper
 
+https://outinsideout.github.io/palette-mapper/
+
 ![Palette Mapper with a mech illustration mapped to a 64-colour palette, original on the left of the split and the mapped result on the right](screenshot.png)
 
 Paste in an image, build a colour palette, and every pixel snaps to its nearest palette colour.
